@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+*:Zone.Identifier
+
+# Data & artifacts
+data/raw/*.csv
+data/processed/*.parquet
+data/processed/*.csv
+models/artifacts/*.joblib
+models/artifacts/*.pt
+models/artifacts/*.json
+!models/artifacts/.gitkeep
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
+.env

@@ -1,0 +1,13 @@
+services:
+  supply-ai:
+    build: .
+    container_name: supply-ai-service
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+      - ./models:/app/models
+    environment:
+      - SUPPLY_AI_DEFAULT_HORIZON_WEEKS=8
+      - SUPPLY_AI_DEFAULT_SERVICE_LEVEL=0.95
+    restart: unless-stopped

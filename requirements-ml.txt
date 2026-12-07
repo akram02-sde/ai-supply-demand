@@ -1,0 +1,7 @@
+# Optional heavy deep-learning / time-series backends (unit8co/darts, Prophet, PyTorch LSTM)
+# Install on top of requirements.txt when GPU / C++ build tools are available:
+#   pip install -r requirements-ml.txt
+u8darts[torch]>=0.30.0
+prophet>=1.1.5
+statsmodels>=0.14.2
+torch>=2.2.0
